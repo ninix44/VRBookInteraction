@@ -3,31 +3,31 @@ loaderVersion = "[46,)"
 license = "MIT"
 
 [[mods]]
-modId = "visor_example"
+modId = "bookinteraction"
 version = "${version}"
-displayName = "VisorExample"
+displayName = "VisorBookInteraction"
 authors = "PhoenixRa"
 displayTest = "NONE"
 description = '''
-The Example Addon for Visor
+Book Interaction for Visor
 
 '''
 
-[[dependencies.visor_example]]
+[[dependencies.bookinteraction]]
 modId = "visor"
 mandatory = true
 versionRange = "[0.2.0-alpha,)"
 ordering = "AFTER"
 side = "BOTH"
 
-[[dependencies.visor_example]]
+[[dependencies.bookinteraction]]
 modId = "forge"
 mandatory = true
 versionRange = "[46,)"
 ordering = "AFTER"
 side = "BOTH"
 
-[[dependencies.visor_example]]
+[[dependencies.bookinteraction]]
 modId = "minecraft"
 mandatory = true
 versionRange = "[1.20,1.20.1]"
