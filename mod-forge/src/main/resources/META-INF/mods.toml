@@ -6,7 +6,7 @@ license = "MIT"
 modId = "bookinteraction"
 version = "${version}"
 displayName = "VisorBookInteraction"
-authors = "PhoenixRa"
+authors = "Ninix"
 displayTest = "NONE"
 description = '''
 Book Interaction for Visor
